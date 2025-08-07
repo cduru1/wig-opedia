@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wig Vendors</title>
+</head>
+<body>
+
+    <h1>WIGOPEDIA</h1>
+    <h2> Hair Vendor List</h2>
+    <p>Tried & Tested</p>
+    {% for wig in wigs%}
+    <h2>Product Name: {{wig.product_name}}</h2>
+    <img src="{{wig.image}}" alt="wig image" width="300" >
+    <br>
+    <a href="{{wig.link}}" target="_blank">Link to product</a>
+    <br>
+    <a href="{{wig.email}}" target="_blank"> Contact</a>
+    {% endfor %}
+
+</body>
+</html>
