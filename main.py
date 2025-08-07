@@ -21,7 +21,7 @@ app = FastAPI()
 
 @app.get("/")
 def read_root():
-    return 'hello you'
+    return templates.TemplateResponse('home.html')
 
 def scrape_isee_hair():
     with sync_playwright() as p:
